@@ -1,0 +1,16 @@
+target/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+*.swp
+.DS_Store
+
+# Images envoyees (photos des biens, scans des pieces)
+uploads/

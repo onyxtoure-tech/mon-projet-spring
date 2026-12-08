@@ -1,0 +1,14 @@
+package com.example.demo.repository;
+
+import com.example.demo.entity.Location;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
+
+import java.util.Optional;
+
+public interface LocationRepository extends JpaRepository<Location, Long>, JpaSpecificationExecutor<Location> {
+
+    Optional<Location> findByBienId(Long bienId);
+
+    boolean existsByBienId(Long bienId);
+}
